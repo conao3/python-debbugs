@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="debbugs: A Python client for the Debbugs bug tracking system" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="debbugs: Planned Python client for the Debbugs bug tracker, with only a stub so far" width="880"></p>
 
-<p align="center"><strong>A Python client for the Debbugs bug tracking system</strong></p>
+<p align="center"><strong>Planned Python client for the Debbugs bug tracker, with only a stub so far</strong></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/python-debbugs" alt="License"></a> <a href="https://github.com/conao3/python-debbugs/stargazers"><img src="https://img.shields.io/github/stars/conao3/python-debbugs?style=flat" alt="GitHub stars"></a></p>
 
